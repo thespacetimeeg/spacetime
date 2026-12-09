@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <title>الزمكان — دراسات اجتماعية للابتدائي والإعدادي</title>
 <meta name="description" content="شرح ومراجعة دراسات اجتماعية للابتدائي والإعدادي — خرائط وألعاب من منهج الوزارة.">
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;background:#efece7;color:#251f21;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif}
+html,body{margin:0;background:#efece7;color:#251f21;font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif}
 .card{max-width:1040px;margin:0 auto;background:#fff;padding:24px}
 .hero{background:#1f2f5c;color:#fff;text-align:center;padding:40px 24px 36px;margin:-24px -24px 28px;border-bottom:6px solid #f28c28;border-radius:24px 24px 0 0}
 .logo{display:block;width:104px;height:104px;margin:0 auto 18px;border-radius:24px;background:#f6efe2}
@@ -86,6 +89,44 @@ p{font-size:15px;line-height:1.9}
  .fields{grid-template-columns:1fr 1fr;gap:10px 18px}
  .opts{grid-template-columns:repeat(3,1fr)}
  .opt{min-height:52px}
+}
+
+/* ---- typography system ---- */
+:root{--ink:#251f21;--ink2:#5c5450;--navy:#1f2f5c;--orange:#f28c28;--line:#ded9d6;--cream:#f6efe2}
+body{font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;font-weight:400;font-size:16px;line-height:1.85;letter-spacing:0;color:var(--ink);-webkit-font-smoothing:antialiased}
+p{margin:0 0 14px;font-size:16px;line-height:1.9;color:var(--ink2)}
+h1.title{font-size:clamp(26px,6vw,40px);font-weight:800;line-height:1.3;letter-spacing:-.2px;margin:0 0 10px}
+.tag{font-size:15px;line-height:1.9;font-weight:400;color:#f3ead9;max-width:360px;margin:0 auto}
+h2.ghead{font-size:clamp(19px,4.4vw,24px);font-weight:800;line-height:1.35;margin:0 0 14px;color:var(--ink)}
+h2.page{font-size:clamp(22px,5vw,30px);font-weight:800;line-height:1.3;margin:0 0 10px;color:var(--navy)}
+.glabel{font-size:12px;font-weight:600;letter-spacing:.4px;color:#9a918c;margin:30px 0 6px}
+h3.sname{font-size:17px;font-weight:700;line-height:1.4;margin:0 0 12px;color:var(--ink)}
+h3.mtitle{font-size:16px;font-weight:700;line-height:1.45;margin:0 0 14px;color:var(--ink)}
+.psub{font-size:15px;line-height:1.9;color:var(--ink2);margin:0 0 24px;max-width:60ch}
+.btn{font-family:inherit;font-size:14px;font-weight:600;line-height:1.4;min-height:44px;border-radius:12px;padding:0 14px;transition:background .15s ease,border-color .15s ease,color .15s ease}
+.btn.primary{font-weight:700}
+.nav a{font-size:14px;font-weight:600;min-height:40px;padding:0 18px;border-radius:999px}
+.back{font-size:14px;font-weight:600}
+.backbar span{font-size:13px;font-weight:600;color:#8a817c}
+.qt{font-size:16px;font-weight:600;line-height:1.75;color:var(--ink)}
+.opt{font-size:15px;font-weight:400;line-height:1.6;min-height:48px;border-radius:12px}
+.opt.right{font-weight:700}
+.fin{font-size:16px;font-weight:400;min-height:46px;border-radius:12px}
+.fnum,.pin,.qn{font-weight:700;font-variant-numeric:tabular-nums}
+.score{font-size:14px;font-weight:700;padding:9px 16px;border-radius:999px}
+.fb{font-size:14px;font-weight:700}
+.why{font-size:14px;font-weight:400;line-height:1.9;color:var(--ink2)}
+.qbar{font-size:14px;font-weight:600;border-radius:14px;padding:12px 16px}
+.closing{font-size:13px;font-weight:400;line-height:1.8;color:#8a817c;margin:34px 0 0;padding-top:18px}
+.stage{border-radius:18px;padding:16px}
+.cover{border-radius:12px}
+.verdict{font-size:14px;line-height:1.8;color:var(--ink2)}
+@media(min-width:768px){
+  p{font-size:16.5px}
+  .psub{font-size:15.5px}
+  .btn{font-size:14px;min-height:46px}
+  .opt{font-size:15px;min-height:54px}
+  .stage{padding:18px}
 }
 </style>
 </head>
