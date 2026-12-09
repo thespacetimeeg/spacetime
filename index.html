@@ -1780,6 +1780,18 @@ function renderGames(stage){
   document.getElementById('resetQuiz').onclick=()=>renderGames(stage);
 }
 
+/* deep links: ?g=prep1&v=games  |  ?g=prep1&v=maps */
+(function(){
+  try{
+    const q=new URLSearchParams(location.search), g=q.get('g'), v=q.get('v');
+    if(!g) return;
+    const st=STAGES.find(x=>x.id===g);
+    if(!st) return;
+    if(v==='maps' && MAPS[g]&&MAPS[g].length) renderMaps(st);
+    else if(v==='games' && QUIZ[g]&&QUIZ[g].length) renderGames(st);
+  }catch(e){}
+})();
+
 let answered={};
 let currentMaps=[];
 let currentQuiz=[];
