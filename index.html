@@ -1781,7 +1781,7 @@ function renderGames(stage){
 }
 
 /* deep links: ?g=prep1&v=games  |  ?g=prep1&v=maps */
-(function(){
+window.addEventListener('load', function(){
   try{
     const q=new URLSearchParams(location.search), g=q.get('g'), v=q.get('v');
     if(!g) return;
@@ -1790,7 +1790,7 @@ function renderGames(stage){
     if(v==='maps' && MAPS[g]&&MAPS[g].length) renderMaps(st);
     else if(v==='games' && QUIZ[g]&&QUIZ[g].length) renderGames(st);
   }catch(e){}
-})();
+});
 
 let answered={};
 let currentMaps=[];
