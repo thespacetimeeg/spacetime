@@ -1,2 +1,4 @@
-images/
+images/*
+!images/volt-*.jpg
+!images/deutsch-*.jpg
 src.html
