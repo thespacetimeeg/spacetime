@@ -23,8 +23,8 @@ a{color:inherit}
 h1{margin:0;font-size:clamp(26px,6vw,42px);font-weight:900;line-height:1.2;color:#fff}
 .sub{margin:10px 0 0;font-size:clamp(14px,2.4vw,17px);line-height:1.85;color:#b9b0a3;font-weight:600;max-width:56ch}
 .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
-@media(min-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:768px){.grid{grid-template-columns:repeat(2,1fr)}}
+
 
 body{color:#111;background:radial-gradient(800px 460px at 80% -120px, rgba(210,31,43,.12), rgba(210,31,43,0) 65%),linear-gradient(180deg,#ffffff 0%,#f4f4f4 60%,#ececec 100%)}
 h1{color:#111}
@@ -32,17 +32,19 @@ h1{color:#111}
 .backlink{color:#111;border-color:rgba(0,0,0,.18);background:#fff}
 .flag{display:flex;gap:5px;margin:12px 0 0}
 .flag i{width:34px;height:6px;border-radius:3px;display:block}
-.card{background:#fff;border:1px solid rgba(0,0,0,.10);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card .cv{display:flex;justify-content:center;padding:16px 16px 0}
-.card .cv img{display:block;width:52%;max-width:210px;height:auto;border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.14)}
-.card .bd{padding:14px 14px 16px}
-.card h2{margin:0 0 12px;font-size:19px;font-weight:900;color:#111}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.b{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 10px;border-radius:12px;
-  background:#111;color:#fff;font-weight:800;font-size:13px;text-decoration:none;border:1px solid #111}
-.b.soon{background:#fff;color:#8a8a8a;border:1px dashed rgba(0,0,0,.28);flex-direction:column;gap:2px;font-size:12.5px}
-.b.ask{grid-column:1/-1;background:#fff;color:#111;border:1px solid #111}
+.stage{border:1px solid rgba(0,0,0,.12);border-radius:20px;padding:16px;background:#fff;box-shadow:0 8px 28px rgba(0,0,0,.10)}
+.stage:hover{border-color:rgba(0,0,0,.28)}
+.sname{margin:0 0 12px;font-size:17px;font-weight:700;line-height:1.4;color:#111}
+.sbody{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:start}
+.cover{border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.12);background:#f3f3f3}
+.cover img{display:block;width:100%;height:auto}
+.acts{display:grid;grid-template-columns:1fr;gap:9px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid #111;
+  border-radius:12px;background:#111;color:#fff;font:inherit;font-size:14px;font-weight:600;text-align:center;text-decoration:none;cursor:pointer}
+.b:hover{background:#dd0000;border-color:#dd0000;color:#fff}
+.b.soon{background:#fff;color:#8a8a8a;border:1px dashed rgba(0,0,0,.28);flex-direction:row;gap:6px;font-size:13.5px;cursor:default}
 .b.soon small{font-size:10.5px;font-weight:700;opacity:.85}
+@media(min-width:768px){.sbody{grid-template-columns:150px 1fr;gap:16px}.b{min-height:46px}}
 </style></head><body>
 <div class="wrap">
   <div class="top"><a class="backlink" href="index.html">← Alle Plattformen</a></div>
@@ -50,41 +52,122 @@ h1{color:#111}
   <p class="sub">Deutsch für Schülerinnen und Schüler — Lehrplan, Arbeitsblätter, Grammatik und Spiele.</p>
   <div class="flag"><i style="background:#111"></i><i style="background:#d21f2b"></i><i style="background:#f2c200"></i></div>
   <div class="grid">
-  <article class="card" id="p1">
-    <div class="cv"><img src="images/deutsch-p1.jpg" alt="Klasse 1" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 1</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p1">Buch fragen</a></div>
+  <article class="stage" id="p1">
+    <h3 class="sname">Klasse 1</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p1.jpg" alt="Klasse 1" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p1" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p2">
-    <div class="cv"><img src="images/deutsch-p2.jpg" alt="Klasse 2" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 2</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p2">Buch fragen</a></div>
+  <article class="stage" id="p2">
+    <h3 class="sname">Klasse 2</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p2.jpg" alt="Klasse 2" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p2" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p3">
-    <div class="cv"><img src="images/deutsch-p3.jpg" alt="Klasse 3" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 3</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p3">Buch fragen</a></div>
+  <article class="stage" id="p3">
+    <h3 class="sname">Klasse 3</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p3.jpg" alt="Klasse 3" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p3" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p4">
-    <div class="cv"><img src="images/deutsch-p4.jpg" alt="Klasse 4" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 4</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p4">Buch fragen</a></div>
+  <article class="stage" id="p4">
+    <h3 class="sname">Klasse 4</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p4.jpg" alt="Klasse 4" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p4" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p5">
-    <div class="cv"><img src="images/deutsch-p5.jpg" alt="Klasse 5" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 5</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p5">Buch fragen</a></div>
+  <article class="stage" id="p5">
+    <h3 class="sname">Klasse 5</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p5.jpg" alt="Klasse 5" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p5" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p6">
-    <div class="cv"><img src="images/deutsch-p6.jpg" alt="Klasse 6" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 6</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-p6">Buch fragen</a></div>
+  <article class="stage" id="p6">
+    <h3 class="sname">Klasse 6</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-p6.jpg" alt="Klasse 6" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-p6" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep1">
-    <div class="cv"><img src="images/deutsch-prep1.jpg" alt="Klasse 7" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 7</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-prep1">Buch fragen</a></div>
+  <article class="stage" id="prep1">
+    <h3 class="sname">Klasse 7</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-prep1.jpg" alt="Klasse 7" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-prep1" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep2">
-    <div class="cv"><img src="images/deutsch-prep2.jpg" alt="Klasse 8" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 8</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-prep2">Buch fragen</a></div>
+  <article class="stage" id="prep2">
+    <h3 class="sname">Klasse 8</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-prep2.jpg" alt="Klasse 8" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-prep2" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep3">
-    <div class="cv"><img src="images/deutsch-prep3.jpg" alt="Klasse 9" loading="lazy"></div>
-    <div class="bd"><h2>Klasse 9</h2><div class="btns"><span class="b soon">Lehrplan<small>bald</small></span><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a><a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a><span class="b soon">Spiele<small>bald</small></span></div><a class="b ask" href="ask.html?b=de-prep3">Buch fragen</a></div>
+  <article class="stage" id="prep3">
+    <h3 class="sname">Klasse 9</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/deutsch-prep3.jpg" alt="Klasse 9" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://www.goethe.de/ins/de/de/prf/gzsd1/ueb.html" target="_blank" rel="noreferrer">Goethe A1</a>
+        <a class="b" href="ask.html?b=de-prep3" target="_blank" rel="noreferrer">Buch fragen</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Arbeitsblätter</a>
+        <a class="b" href="https://www.facebook.com/DeutschAcademyEG" target="_blank" rel="noreferrer">Grammatik</a>
+        <span class="b soon">Spiele<small>bald</small></span>
+      </div>
+    </div>
   </article>
   </div>
 </div></body></html>
