@@ -63,6 +63,7 @@ h1 .hero-wm{width:min(100%,520px);height:auto;display:block;filter:drop-shadow(0
     radial-gradient(600px 300px at 70% 0%, rgba(255,47,208,.35), rgba(255,47,208,0) 60%),
     linear-gradient(150deg,#1d0733,#0b0416 70%);
   box-shadow:0 26px 80px rgba(0,0,0,.55),inset 0 0 60px rgba(192,38,255,.18)}
+.shot .ph svg{width:62%;max-width:330px;height:auto;filter:drop-shadow(0 0 22px rgba(255,47,208,.45))}
 .shot .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:rgba(185,166,255,.55);
   font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
 .chip{position:absolute;display:flex;flex-direction:column;gap:1px;padding:8px 12px;border-radius:12px;
@@ -143,7 +144,14 @@ footer{margin-top:26px;padding:26px 0 40px;border-top:1px solid var(--line);colo
       </div>
     </div>
     <div class="shot">
-      <div class="ph">مكان صورة المنصة — ١٦:٩</div>
+      <div class="ph"><svg viewBox="0 0 200 200" aria-hidden="true"><defs>
+<linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2FD0"/><stop offset="1" stop-color="#C026FF"/></linearGradient>
+<radialGradient id="hr"><stop offset="0" stop-color="#FF2FD0" stop-opacity=".30"/><stop offset="1" stop-color="#FF2FD0" stop-opacity="0"/></radialGradient></defs>
+<circle cx="100" cy="100" r="94" fill="url(#hr)"/>
+<circle cx="100" cy="100" r="76" fill="none" stroke="url(#hg)" stroke-opacity=".38" stroke-width="1"/>
+<circle cx="100" cy="100" r="56" fill="none" stroke="url(#hg)" stroke-opacity=".22" stroke-width="1"/>
+<path d="M120 46 L66 100 L120 154" fill="none" stroke="url(#hg)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84 66 L50 100 L84 134" fill="none" stroke="#F4F0FF" stroke-opacity=".6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div class="chip c1"><b>٣</b><span>منصات</span></div>
       <div class="chip c2"><b>٢١</b><span>مرحلة</span></div>
       <div class="chip c3"><b>٦</b><span>خرائط ومراحل</span></div>
