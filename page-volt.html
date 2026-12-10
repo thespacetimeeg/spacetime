@@ -23,8 +23,8 @@ a{color:inherit}
 h1{margin:0;font-size:clamp(26px,6vw,42px);font-weight:900;line-height:1.2;color:#fff}
 .sub{margin:10px 0 0;font-size:clamp(14px,2.4vw,17px);line-height:1.85;color:#b9b0a3;font-weight:600;max-width:56ch}
 .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
-@media(min-width:760px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1080px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:768px){.grid{grid-template-columns:repeat(2,1fr)}}
+
 
 body{background:radial-gradient(800px 460px at 20% -120px, rgba(255,210,30,.22), rgba(255,210,30,0) 65%),linear-gradient(180deg,#141414 0%,#0a0a0a 60%,#050505 100%)}
 h1,.card h2{color:#ffd21e}
@@ -32,46 +32,102 @@ h1,.card h2{color:#ffd21e}
 .backlink{color:#ffd21e;border-color:rgba(255,210,30,.4)}
 .bolt{font-size:52px;line-height:1}
 .hero{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.card{background:#101010;border:1px solid rgba(255,210,30,.28);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card .cv{background:#000;display:flex;justify-content:center;padding:16px 16px 0}
-.card .cv img{display:block;width:52%;max-width:210px;height:auto;border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.55)}
-.card .bd{padding:14px 14px 16px}
-.card h2{margin:0 0 12px;font-size:19px;font-weight:900}
-.btns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.b{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 10px;border-radius:12px;
-  background:#ffd21e;color:#111;font-weight:800;font-size:13.5px;text-decoration:none;border:1px solid #ffd21e}
-.b.soon{background:transparent;color:#8d8d8d;border:1px dashed rgba(255,210,30,.35);flex-direction:column;gap:2px;font-size:13px}
-.b.ask{grid-column:1/-1;background:transparent;color:#ffd21e;border:1px solid #ffd21e}
+.stage{border:1px solid rgba(255,210,30,.28);border-radius:20px;padding:16px;background:#101010;box-shadow:0 8px 28px rgba(0,0,0,.45)}
+.stage:hover{border-color:rgba(255,210,30,.55)}
+.sname{margin:0 0 12px;font-size:17px;font-weight:700;line-height:1.4;color:#ffd21e}
+.sbody{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:start}
+.cover{border-radius:12px;overflow:hidden;border:1px solid rgba(255,210,30,.25);background:#000}
+.cover img{display:block;width:100%;height:auto}
+.acts{display:grid;grid-template-columns:1fr;gap:9px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;border:1px solid rgba(255,210,30,.35);
+  border-radius:12px;background:rgba(255,255,255,.03);color:#ffd21e;font:inherit;font-size:14px;font-weight:600;text-align:center;text-decoration:none;cursor:pointer}
+.b:hover{border-color:rgba(255,210,30,.7);background:rgba(255,210,30,.12);color:#fff}
+.b.soon{border-style:dashed;border-color:rgba(200,200,200,.25);color:rgba(200,200,200,.6);background:transparent;flex-direction:row;gap:6px;font-size:13.5px;cursor:default}
 .b.soon small{font-size:10.5px;font-weight:700;opacity:.85}
+@media(min-width:768px){.sbody{grid-template-columns:150px 1fr;gap:16px}.b{min-height:46px}}
 </style></head><body>
 <div class="wrap">
   <div class="top"><a class="backlink" href="index.html">→ كل المنصات</a></div>
   <div class="hero"><div class="bolt">⚡</div><div><h1>Volt</h1>
     <p class="sub">العلوم لكل مرحلة: منهج الوزارة، النماذج، تجارب المرحلة، وألعاب.</p></div></div>
   <div class="grid">
-  <article class="card" id="p4">
-    <div class="cv"><img src="images/volt-p4.jpg" alt="رابعة ابتدائي" loading="lazy"></div>
-    <div class="bd"><h2>رابعة ابتدائي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_Ar_prim4_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=p4" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=p4" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-p4">اسأل الكتاب</a></div>
+  <article class="stage" id="p4">
+    <h3 class="sname">رابعة ابتدائي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-p4.jpg" alt="رابعة ابتدائي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary4/Term1/StudentBook/Science_Ar_prim4_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-p4" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=p4" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=p4" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p5">
-    <div class="cv"><img src="images/volt-p5.jpg" alt="خامسة ابتدائي" loading="lazy"></div>
-    <div class="bd"><h2>خامسة ابتدائي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Science_Ar_prim5_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=p5" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=p5" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-p5">اسأل الكتاب</a></div>
+  <article class="stage" id="p5">
+    <h3 class="sname">خامسة ابتدائي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-p5.jpg" alt="خامسة ابتدائي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary5/Term1/StudentBook/Science_Ar_prim5_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-p5" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=p5" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=p5" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="p6">
-    <div class="cv"><img src="images/volt-p6.jpg" alt="سادسة ابتدائي" loading="lazy"></div>
-    <div class="bd"><h2>سادسة ابتدائي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Science_Primary6_T1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=p6" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=p6" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-p6">اسأل الكتاب</a></div>
+  <article class="stage" id="p6">
+    <h3 class="sname">سادسة ابتدائي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-p6.jpg" alt="سادسة ابتدائي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Primary/Primary6/Term1/StudentBook/Science_Primary6_T1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-p6" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=p6" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=p6" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep1">
-    <div class="cv"><img src="images/volt-prep1.jpg" alt="أولى إعدادي" loading="lazy"></div>
-    <div class="bd"><h2>أولى إعدادي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Science_Prep1_T1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=prep1" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=prep1" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-prep1">اسأل الكتاب</a></div>
+  <article class="stage" id="prep1">
+    <h3 class="sname">أولى إعدادي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-prep1.jpg" alt="أولى إعدادي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory1/Term1/StudentBook/Science_Prep1_T1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-prep1" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep1" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep1" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep2">
-    <div class="cv"><img src="images/volt-prep2.jpg" alt="تانية إعدادي" loading="lazy"></div>
-    <div class="bd"><h2>تانية إعدادي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Science_Ar_prep2_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=prep2" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=prep2" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-prep2">اسأل الكتاب</a></div>
+  <article class="stage" id="prep2">
+    <h3 class="sname">تانية إعدادي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-prep2.jpg" alt="تانية إعدادي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory2/Term1/StudentBook/Science_Ar_prep2_t1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-prep2" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep2" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep2" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
-  <article class="card" id="prep3">
-    <div class="cv"><img src="images/volt-prep3.jpg" alt="تالتة إعدادي" loading="lazy"></div>
-    <div class="bd"><h2>تالتة إعدادي</h2><div class="btns"><a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Science_AR_Prp3_Tr1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a><a class="b" href="https://wa.me/201287479146?text=prep3" target="_blank" rel="noreferrer">النماذج</a><a class="b" href="https://wa.me/201287479146?text=prep3" target="_blank" rel="noreferrer">تجارب المرحلة</a><span class="b soon">ألعاب<small>قريبًا</small></span></div><a class="b ask" href="ask.html?b=science-prep3">اسأل الكتاب</a></div>
+  <article class="stage" id="prep3">
+    <h3 class="sname">تالتة إعدادي</h3>
+    <div class="sbody">
+      <div class="cover"><img src="images/volt-prep3.jpg" alt="تالتة إعدادي" loading="lazy"></div>
+      <div class="acts">
+        <a class="b" href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Prepratory/Prepratory3/Term1/StudentBook/Science_AR_Prp3_Tr1.pdf" target="_blank" rel="noreferrer">منهج الوزارة</a>
+        <a class="b" href="ask.html?b=science-prep3" target="_blank" rel="noreferrer">اسأل الكتاب</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep3" target="_blank" rel="noreferrer">النماذج</a>
+        <a class="b" href="https://wa.me/201287479146?text=prep3" target="_blank" rel="noreferrer">تجارب المرحلة</a>
+        <span class="b soon">ألعاب<small>قريبًا</small></span>
+      </div>
+    </div>
   </article>
   </div>
 </div></body></html>
