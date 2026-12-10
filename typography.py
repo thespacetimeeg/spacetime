@@ -58,7 +58,7 @@ h3.mtitle{font-size:16px;font-weight:700;line-height:1.45;margin:0 0 14px;color:
   .stage{padding:18px}
 }
 """
-if 'typography system' not in src:
+if False:
     src = src.replace('</style>', type_css + '</style>', 1)
 
 open(root + '/src.html', 'w', encoding='utf-8').write(src)
@@ -76,6 +76,8 @@ def emb(fn, w, q):
 html = src
 for fn in ['models-p4.jpg', 'models-p5.jpg', 'models-p6.jpg', 'models-prep1.jpg', 'models-prep2.jpg', 'models-prep3.jpg']:
     html = html.replace("'" + fn + "'", "'" + emb(fn, 320, 78) + "'")
+html = html.replace('src="coloring.jpg"', 'src="' + emb('coloring.jpg', 320, 80) + '"')
+html = html.replace('src="research.jpg"', 'src="' + emb('research.jpg', 320, 80) + '"')
 for fn in ['map-p4-a.jpg', 'map-p4-b.jpg']:
     html = html.replace("'" + fn + "'", "'" + emb(fn, 1100, 80) + "'")
 lg = Image.open(root + '/images/logo.png').convert('RGBA')

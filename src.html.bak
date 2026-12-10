@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;900&display=swap" rel="stylesheet">
+<title>الزمكان — دراسات اجتماعية للابتدائي والإعدادي</title>
+<meta name="description" content="شرح ومراجعة دراسات اجتماعية للابتدائي والإعدادي — خرائط وألعاب من منهج الوزارة.">
+<style>
+*{box-sizing:border-box}
+:root{
+  --navy:#050b1a; --navy2:#08152e; --navy3:#0d2140;
+  --gold:#f5c46a; --gold2:#fde3b2; --gold3:#e0a33c;
+  --teal:#2ec4b6; --cream:#f3ead9; --muted:#b9b0a3;
+  --line:rgba(245,196,106,.22); --card:rgba(255,255,255,.045);
+}
+html,body{margin:0;background:#03060f;color:var(--cream);
+  font-family:"Cairo","Segoe UI",Tahoma,system-ui,sans-serif;font-weight:500;font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased}
+body{background:
+  radial-gradient(1100px 520px at 50% -140px, rgba(245,196,106,.20), rgba(245,196,106,0) 62%),
+  radial-gradient(700px 400px at 88% 8%, rgba(46,196,182,.12), rgba(46,196,182,0) 60%),
+  linear-gradient(180deg,#050b1a 0%,#04091a 45%,#03060f 100%);
+  background-attachment:fixed}
+.card{max-width:1040px;margin:0 auto;padding:24px;position:relative}
+.card::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;z-index:0;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(253,227,178,.10) 0 1.2px, transparent 1.3px),
+    radial-gradient(circle at 78% 42%, rgba(253,227,178,.08) 0 1px, transparent 1.1px),
+    radial-gradient(circle at 42% 82%, rgba(46,196,182,.10) 0 1px, transparent 1.1px);
+  background-size:220px 220px, 260px 260px, 300px 300px}
+.card>*{position:relative;z-index:1}
+.hero{background:
+  radial-gradient(680px 300px at 50% 0%, rgba(245,196,106,.22), rgba(245,196,106,0) 70%),
+  linear-gradient(180deg,#071228 0%,#050d1e 100%);
+  color:#fff;text-align:center;padding:44px 24px 40px;margin:0 0 30px;
+  border:1px solid var(--line);border-radius:24px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -10% -60px -10%;height:130px;
+  background:radial-gradient(closest-side, rgba(245,196,106,.30), rgba(245,196,106,0) 70%)}
+.logo{display:block;width:106px;height:106px;margin:0 auto 18px;border-radius:26px;background:#f6efe2;
+  box-shadow:0 10px 30px rgba(245,196,106,.22)}
+h1.title{font-size:clamp(28px,6vw,42px);font-weight:900;line-height:1.3;letter-spacing:-.4px;margin:0 0 10px;
+  color:#fff;text-shadow:0 2px 24px rgba(245,196,106,.28)}
+.tag{font-size:15px;line-height:1.95;font-weight:500;color:#e7dcc8;max-width:370px;margin:0 auto}
+.kw{color:var(--gold);font-weight:700}
+.cta{margin-top:24px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 0 10px}
+.nav a{display:inline-flex;align-items:center;min-height:42px;padding:0 20px;border:1px solid var(--line);
+  border-radius:999px;color:var(--gold2);font-size:14px;font-weight:600;text-decoration:none;
+  background:rgba(255,255,255,.03)}
+.nav a:hover{border-color:var(--gold);color:#fff;background:rgba(245,196,106,.10)}
+.glabel{margin:32px 0 6px;font-size:12px;font-weight:600;letter-spacing:.6px;color:var(--gold3)}
+.ghead{margin:0 0 16px;font-size:clamp(20px,4.4vw,26px);font-weight:900;line-height:1.35;color:#fff}
+.stages{display:grid;grid-template-columns:1fr;gap:16px}
+.stage{border:1px solid var(--line);border-radius:20px;padding:16px;background:var(--card);
+  box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.stage:hover{border-color:rgba(245,196,106,.45)}
+.sname{margin:0 0 12px;font-size:17px;font-weight:700;line-height:1.4;color:#fff}
+.sbody{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:start}
+.cover{border-radius:12px;overflow:hidden;border:1px solid rgba(245,196,106,.25);background:#0a1526}
+.cover img{display:block;width:100%;height:auto}
+.acts{display:grid;grid-template-columns:1fr;gap:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;
+  border:1px solid rgba(245,196,106,.35);border-radius:12px;background:rgba(255,255,255,.03);
+  color:var(--gold2);font:inherit;font-size:14px;font-weight:600;text-align:center;text-decoration:none;cursor:pointer;
+  transition:background .15s ease,border-color .15s ease,color .15s ease}
+.btn:hover{border-color:var(--gold);background:rgba(245,196,106,.12);color:#fff}
+.btn.live{border-color:var(--gold);color:var(--gold)}
+.btn.live:hover{background:var(--gold);color:#0b1730}
+.btn.off{border-style:dashed;border-color:rgba(185,176,163,.28);color:rgba(185,176,163,.55);cursor:default;background:transparent}
+.btn.primary{background:linear-gradient(180deg,#f7d089,#e0a33c);border-color:#e0a33c;color:#0b1730;font-weight:800}
+.btn.primary:hover{background:linear-gradient(180deg,#ffe0a4,#eab04a);color:#0b1730}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.backbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 22px;
+  padding-bottom:14px;border-bottom:1px solid var(--line)}
+.back{background:none;border:0;padding:6px 0;color:var(--gold);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.backbar span{font-size:13px;font-weight:600;color:var(--muted)}
+h2.page{font-size:clamp(23px,5vw,32px);font-weight:900;line-height:1.3;margin:0 0 10px;color:#fff}
+.psub{margin:0 0 26px;font-size:15px;line-height:1.95;color:var(--muted);max-width:62ch}
+.map{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+.map:first-of-type{margin-top:8px;padding-top:0;border-top:0}
+.mtitle{margin:0 0 14px;font-size:16px;font-weight:700;line-height:1.45;color:var(--gold2)}
+.frame{position:relative;width:100%;max-width:640px;margin:0 auto;border:1px solid rgba(245,196,106,.3);
+  border-radius:16px;overflow:hidden;background:#0a1526;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.frame img{display:block;width:100%;height:100%;object-fit:cover}
+.pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:50%;background:#0b1730;border:2px solid var(--gold);color:var(--gold2);
+  font-size:12px;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.fields{display:grid;grid-template-columns:1fr;gap:10px;margin-top:18px}
+.field{display:grid;grid-template-columns:30px 1fr;align-items:center;gap:6px 10px}
+.fnum{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;
+  background:rgba(245,196,106,.14);border:1px solid rgba(245,196,106,.4);color:var(--gold);font-size:13px;font-weight:800}
+.fin{width:100%;min-height:46px;padding:0 14px;border:1px solid rgba(245,196,106,.25);border-radius:12px;
+  background:rgba(8,20,40,.85);color:var(--cream);font:inherit;font-size:16px;font-weight:500}
+.fin::placeholder{color:rgba(185,176,163,.7)}
+.fin:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.field.ok .fin{border-color:#43c08a;background:rgba(67,192,138,.10)}
+.field.no .fin{border-color:#e2685a;background:rgba(226,104,90,.10)}
+.mark{grid-column:2;font-size:13px;font-weight:700}
+.field.ok .mark{color:#6fd8a4}
+.field.no .mark{color:#f09084}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}
+.bar .btn{width:auto;padding:0 24px}
+.score{padding:9px 16px;border-radius:999px;background:rgba(245,196,106,.14);border:1px solid rgba(245,196,106,.35);
+  color:var(--gold2);font-size:14px;font-weight:700}
+.score.full{background:rgba(67,192,138,.16);border-color:rgba(67,192,138,.5);color:#8ee3b6}
+.verdict{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--muted)}
+.qbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin:0 0 8px;padding:12px 16px;
+  border-radius:14px;background:rgba(245,196,106,.08);border:1px solid var(--line);color:var(--gold2);font-size:14px;font-weight:700}
+.qbar b{color:#fff}
+.q{padding:20px 0;border-top:1px solid var(--line)}
+.qt{display:flex;align-items:flex-start;gap:10px;margin:0 0 12px;font-size:16px;font-weight:700;line-height:1.75;color:#fff}
+.qn{flex:0 0 28px;display:flex;align-items:center;justify-content:center;width:28px;height:28px;margin-top:2px;
+  border-radius:50%;background:linear-gradient(180deg,#f7d089,#e0a33c);color:#0b1730;font-size:13px;font-weight:800}
+.opts{display:grid;grid-template-columns:1fr;gap:9px}
+.opt{width:100%;min-height:48px;padding:10px 16px;border:1px solid rgba(245,196,106,.22);border-radius:12px;
+  background:rgba(255,255,255,.03);color:var(--cream);font:inherit;font-size:15px;font-weight:500;line-height:1.6;
+  text-align:start;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.opt:hover{border-color:var(--gold);background:rgba(245,196,106,.10)}
+.opt.right{border-color:#43c08a;background:rgba(67,192,138,.14);color:#c8f4dc;font-weight:700}
+.opt.wrong{border-color:#e2685a;background:rgba(226,104,90,.12);color:#ffd7d1}
+.fb{margin:10px 0 0;font-size:14px;font-weight:700}
+.fb.ok{color:#8ee3b6}
+.fb.no{color:#f09084}
+.why{margin:8px 0 0;font-size:14px;font-weight:500;line-height:1.9;color:var(--muted)}
+.closing{margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:13px;font-weight:500;color:rgba(185,176,163,.75)}
+p{font-size:16px;line-height:1.9;color:var(--muted)}
+@media(min-width:768px){
+ .card{padding:36px}
+ .hero{padding:56px 36px 50px;margin-bottom:34px}
+ .logo{width:122px;height:122px}
+ .stages{grid-template-columns:repeat(2,1fr)}
+ .sbody{grid-template-columns:150px 1fr;gap:16px}
+ .pin{width:28px;height:28px;font-size:13px}
+ .fields{grid-template-columns:1fr 1fr;gap:12px 20px}
+ .opts{grid-template-columns:repeat(3,1fr)}
+ .opt{min-height:56px}
+ .btn{min-height:46px}
+}
+
+</style>
+</head>
+<body>
+<div class="card">
+  <section class="hero">
+    <img class="logo" src="logo.png" alt="شعار الزمكان">
+    <h1 class="title">الزمكان</h1>
+    <p class="tag">شرح ومراجعة <span class="kw">دراسات اجتماعية</span> للابتدائي والإعدادي</p>
+    <div class="cta"><a class="btn primary" href="https://wa.me/201287479146" target="_blank" rel="noreferrer">كلمني على واتساب</a></div>
+  </section>
+
+  <nav class="nav"><a href="#stages">الصفوف</a><a href="#contact">تواصل</a></nav>
+
+  <main id="home">
+    <div class="glabel">الصفوف</div>
+    <h2 class="ghead">اختار <span class="kw">صفك</span></h2>
+    <div class="stages" id="stages"></div>
+
+    <div class="glabel" id="contact">تواصل</div>
+    <h2 class="ghead">كلمني على <span class="kw">واتساب</span></h2>
+    <p>على واتساب، أي وقت. ابعت سؤالك وأنا برد عليك.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://wa.me/201287479146" target="_blank" rel="noreferrer">كلمني على واتساب</a>
+      <a class="btn" href="https://www.facebook.com/thespacetimeeg" target="_blank" rel="noreferrer">صفحة الفيسبوك</a>
+    </div>
+  </main>
+
+  <main id="maps" hidden></main>
+  <main id="games" hidden></main>
+
+  <p class="closing">المحتوى من <span class="kw">الكتاب المدرسي</span>.</p>
+</div>
+
+<script>
+const MINISTRY = 'https://studentbooks.moe.gov.eg';
+const STORE = 'https://thespacetime.basata.shop';
+
+const STAGES = [
+  {id:'p4', name:'الصف الرابع الابتدائي', cover:'models-p4.jpg', models:STORE+'/p/p4-models-t1', ready:true},
+  {id:'p5', name:'الصف الخامس الابتدائي', cover:'models-p5.jpg', models:STORE+'/p/p5-models-t1', ready:false},
+  {id:'p6', name:'الصف السادس الابتدائي', cover:'models-p6.jpg', models:STORE+'/p/p6-models-t1', ready:false},
+  {id:'prep1', name:'الصف الأول الإعدادي', cover:'models-prep1.jpg', models:STORE+'/p/prep1-models-t1', ready:false},
+  {id:'prep2', name:'الصف الثاني الإعدادي', cover:'models-prep2.jpg', models:STORE+'/p/prep2-models-t1', ready:false},
+  {id:'prep3', name:'الصف الثالث الإعدادي', cover:'models-prep3.jpg', models:STORE+'/p/prep3-models-t1', ready:false}
+];
+
+const MAPS = {
+  p4: [
+    {title:'خريطة ١: مصر وجيرانها', img:'map-p4-a.jpg', ratio:'1201 / 982', alt:'خريطة مصر من كتاب الوزارة عليها أرقام على الأماكن',
+     points:[
+      {n:1,x:22.98,y:5.6,name:'البحر المتوسط',accept:['البحر المتوسط','البحر الابيض المتوسط','المتوسط']},
+      {n:2,x:82.51,y:56.52,name:'البحر الأحمر',accept:['البحر الأحمر','البحر الاحمر','الأحمر']},
+      {n:3,x:36.72,y:17.82,name:'الدلتا',accept:['الدلتا','دلتا النيل','دلتا نهر النيل','الوجه البحري']},
+      {n:4,x:73.77,y:23.93,name:'شبه جزيرة سيناء',accept:['شبه جزيرة سيناء','سيناء','شبة جزيرة سيناء']},
+      {n:5,x:24.23,y:40.73,name:'الصحراء الغربية',accept:['الصحراء الغربية','الصحراء الغربيه']},
+      {n:6,x:62.53,y:61.1,name:'الصحراء الشرقية',accept:['الصحراء الشرقية','الصحراء الشرقيه']}
+     ]},
+    {title:'خريطة ٢: أشكال سطح الأرض', img:'map-p4-b.jpg', ratio:'816 / 840', alt:'خريطة مستويات الارتفاع في مصر من كتاب الوزارة عليها أرقام على الأماكن',
+     points:[
+      {n:1,x:24.51,y:4.76,name:'البحر المتوسط',accept:['البحر المتوسط','البحر الابيض المتوسط','المتوسط']},
+      {n:2,x:56.37,y:17.86,name:'الدلتا',accept:['الدلتا','دلتا النيل','دلتا نهر النيل','الوجه البحري']},
+      {n:3,x:28.19,y:28.57,name:'منخفض القطارة',accept:['منخفض القطارة','منخفض القطاره','القطارة','القطاره']},
+      {n:4,x:91.3,y:38.33,name:'جبل سانت كاترين',accept:['جبل سانت كاترين','سانت كاترين','جبل سانت كاثرين','سانت كاثرين']},
+      {n:5,x:71.69,y:86.67,name:'بحيرة ناصر',accept:['بحيرة ناصر','بحيره ناصر','ناصر']}
+     ]}
+  ]
+};
+
+const QUIZ = {
+  p4: [
+   {q:'عدد قارات العالم', options:['خمس قارات','ست قارات','سبع قارات'], correct:2, why:'الكتاب بيقول إن قارات العالم سبع، وأكبرها آسيا وأصغرها أستراليا.'},
+   {q:'أكبر قارات العالم مساحةً', options:['قارة آسيا','قارة إفريقيا','قارة أوروبا'], correct:0, why:'آسيا هي أكبر القارات مساحة، وده اللي بيفسّر كثافة سكانها وتنوع مناخها.'},
+   {q:'عدد محيطات العالم', options:['ثلاثة محيطات','خمسة محيطات','سبعة محيطات'], correct:1, why:'المحيطات خمسة، وأكبرها الهادي وأصغرها المتجمد الشمالي.'},
+   {q:'أكبر محيطات العالم مساحةً', options:['المحيط الأطلنطي','المحيط الهندي','المحيط الهادي'], correct:2, why:'الهادي أكبر المحيطات، وبيغطي حوالي ثلث سطح الأرض.'},
+   {q:'أصغر محيطات العالم مساحةً', options:['المحيط المتجمد الشمالي','المحيط الهندي','المحيط الهادي'], correct:0, why:'المتجمد الشمالي أصغر المحيطات، وموقعه حول القطب الشمالي.'},
+   {q:'تقع مصر في الركن الشمالي الشرقي من قارة', options:['آسيا','إفريقيا','أوروبا'], correct:1, why:'مصر في الركن الشمالي الشرقي من إفريقيا، وده اللي خلّى موقعها جسر بين قارات العالم القديم.'},
+   {q:'يحد مصر من الغرب دولة', options:['السودان','ليبيا','فلسطين'], correct:1, why:'الحدود الدولية: ليبيا غربًا، السودان جنوبًا، فلسطين شمال شرق، والبحر الأحمر وخليج العقبة شرقًا.'},
+   {q:'يحد مصر من الشمال', options:['البحر الأحمر','البحر المتوسط','خليج العقبة'], correct:1, why:'البحر المتوسط شمال مصر، وبيطل عليه ساحل الدلتا.'},
+   {q:'أعلى قمة جبلية في مصر هي', options:['جبل سانت كاترين','هضبة الجلف الكبير','تلال المقطم'], correct:0, why:'جبل سانت كاترين في جنوب سيناء هو أعلى قمة في مصر.'},
+   {q:'تقع هضبة الجلف الكبير في', options:['شمال سيناء','جنوب غرب مصر','الدلتا'], correct:1, why:'الجلف الكبير هضبة في جنوب غرب مصر داخل الصحراء الغربية.'}
+  ]
+};
+
+const AR=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+const ar=n=>String(n).split('').map(d=>AR[+d]||d).join('');
+
+function tidy(v){
+  return v.replace(/[\u064B-\u0652\u0640]/g,'')
+    .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')
+    .replace(/[^\u0621-\u064A\s]/g,' ').replace(/\s+/g,' ').trim().replace(/^ال/,'');
+}
+
+document.getElementById('stages').innerHTML = STAGES.map(s=>{
+  const maps = s.ready
+    ? '<button type="button" class="btn live" data-go="maps">الخرائط</button><button type="button" class="btn live" data-go="games">الألعاب</button>'
+    : '<span class="btn off">الخرائط</span><span class="btn off">الألعاب</span>';
+  return '<article class="stage"><h3 class="sname">'+s.name+'</h3><div class="sbody">'
+    + '<div class="cover"><img src="'+s.cover+'" alt="غلاف نماذج امتحانات '+s.name+'"></div>'
+    + '<div class="acts">'
+    + '<a class="btn" href="'+MINISTRY+'" target="_blank" rel="noreferrer">منهج الوزارة</a>'
+    + '<a class="btn" href="'+s.models+'" target="_blank" rel="noreferrer">النماذج</a>'
+    + maps + '</div></div></article>';
+}).join('');
+
+const home=document.getElementById('home'), mapsEl=document.getElementById('maps'), gamesEl=document.getElementById('games');
+function show(which){
+  home.hidden = which!=='home';
+  mapsEl.hidden = which!=='maps';
+  gamesEl.hidden = which!=='games';
+  window.scrollTo(0,0);
+}
+document.addEventListener('click', e=>{
+  const go=e.target.closest('[data-go]');
+  if(go){ const s=STAGES.find(x=>x.ready); go.dataset.go==='maps'?renderMaps(s):renderGames(s); }
+  const back=e.target.closest('[data-home]');
+  if(back) show('home');
+});
+
+function backbar(label){
+  return '<div class="backbar"><button type="button" class="back" data-home>→ رجوع للصفوف</button><span>'+label+'</span></div>';
+}
+
+function renderMaps(stage){
+  const list=MAPS[stage.id]||[];
+  mapsEl.innerHTML = backbar('خرائط '+stage.name)
+    + '<h2 class="page">خرائط '+stage.name+'</h2>'
+    + '<p class="psub">اكتب <span class="kw">اسم المكان</span> اللي عند كل رقم في الخانة اللي جنبه، وبعدين دوس «صحّح» وتشوف الصح والغلط والنتيجة.</p>'
+    + list.map((m,mi)=>'<section class="map"><h3 class="mtitle">'+m.title+'</h3>'
+        + '<div class="frame" style="aspect-ratio:'+m.ratio+'"><img src="'+m.img+'" alt="'+m.alt+'">'
+        + m.points.map(p=>'<span class="pin" style="left:'+p.x+'%;top:'+p.y+'%">'+ar(p.n)+'</span>').join('')
+        + '</div><div class="fields" data-map="'+mi+'">'
+        + m.points.map(p=>'<label class="field"><span class="fnum">'+ar(p.n)+'</span>'
+            + '<input class="fin" type="text" placeholder="اسم المكان" autocomplete="off" data-n="'+p.n+'"><em class="mark"></em></label>').join('')
+        + '</div><div class="bar"><button type="button" class="btn primary" data-check="'+mi+'">صحّح</button>'
+        + '<button type="button" class="btn" data-reset="'+mi+'">جرّب تاني</button>'
+        + '<span class="score" hidden></span></div><p class="verdict" hidden></p></section>').join('')
+    + '<p class="closing">الخرائط من كتاب الدراسات الاجتماعية، '+stage.name+'.</p>';
+  show('maps');
+  mapsEl.querySelectorAll('[data-check]').forEach(b=>b.onclick=()=>checkMap(+b.dataset.check));
+  mapsEl.querySelectorAll('[data-reset]').forEach(b=>b.onclick=()=>resetMap(+b.dataset.reset));
+  mapsEl.querySelectorAll('.fin').forEach(inp=>inp.addEventListener('input',()=>{
+    const sec=inp.closest('section'); sec.querySelector('.score').hidden=true; sec.querySelector('.verdict').hidden=true;
+    inp.closest('.field').className='field';
+    inp.closest('.field').querySelector('.mark').textContent='';
+  }));
+}
+
+function checkMap(mi){
+  const m=(MAPS.p4||[])[mi]; const sec=mapsEl.querySelectorAll('.map')[mi];
+  let score=0;
+  sec.querySelectorAll('.field').forEach((f,i)=>{
+    const p=m.points[i]; const v=f.querySelector('.fin').value;
+    const ok=v.trim() && p.accept.some(a=>tidy(a)===tidy(v));
+    if(ok) score++;
+    f.className='field '+(ok?'ok':'no');
+    f.querySelector('.mark').textContent = ok?'صح':'الصح: '+p.name;
+  });
+  const sc=sec.querySelector('.score');
+  sc.textContent = ar(score)+' من '+ar(m.points.length)+' صح';
+  sc.className='score'+(score===m.points.length?' full':'');
+  sc.hidden=false;
+  const vd=sec.querySelector('.verdict');
+  vd.textContent = score===m.points.length ? 'كل الإجابات صح، ممتاز.' : 'شوف الغلط اللي بالأحمر، واكتب الاسم الصح وجرّب تاني.';
+  vd.hidden=false;
+}
+
+function resetMap(mi){
+  const sec=mapsEl.querySelectorAll('.map')[mi];
+  sec.querySelectorAll('.field').forEach(f=>{ f.className='field'; f.querySelector('.fin').value=''; f.querySelector('.mark').textContent=''; });
+  sec.querySelector('.score').hidden=true; sec.querySelector('.verdict').hidden=true;
+}
+
+function renderGames(stage){
+  const qs=QUIZ[stage.id]||[];
+  gamesEl.innerHTML = backbar('ألعاب '+stage.name)
+    + '<h2 class="page">ألعاب '+stage.name+'</h2>'
+    + '<p class="psub">'+ar(qs.length)+' أسئلة اختيار من متعدد من منهج الصف. اختار إجابة واعرف على طول صح ولا غلط، ومعاها تفسير الإجابة.</p>'
+    + '<div class="qbar"><span>جاوبت <b class="done">٠</b> من '+ar(qs.length)+'</span><span>صح <b class="okcount">٠</b></span></div>'
+    + qs.map((q,i)=>'<section class="q"><p class="qt"><span class="qn">'+ar(i+1)+'</span>'+q.q+'</p>'
+        + '<div class="opts">'+q.options.map((o,oi)=>'<button type="button" class="opt" data-q="'+i+'" data-o="'+oi+'">'+o+'</button>').join('')+'</div>'
+        + '<p class="fb" hidden></p><p class="why" hidden></p></section>').join('')
+    + '<div class="bar"><button type="button" class="btn primary" id="resetQuiz">جرّب تاني</button><span class="score" id="quizScore" hidden></span></div>'
+    + '<p class="closing">الأسئلة من كتاب الدراسات الاجتماعية، '+stage.name+'.</p>';
+  show('games');
+  gamesEl.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(+b.dataset.q,+b.dataset.o));
+  document.getElementById('resetQuiz').onclick=()=>renderGames(stage);
+}
+
+const answered={};
+function answer(qi,oi){
+  const qs=QUIZ.p4; const q=qs[qi]; if(answered[qi]) return;
+  answered[qi]=oi;
+  const sec=gamesEl.querySelectorAll('.q')[qi];
+  sec.querySelectorAll('.opt').forEach((b,bi)=>{
+    if(bi===q.correct) b.classList.add('right');
+    if(bi===oi && oi!==q.correct) b.classList.add('wrong');
+  });
+  const fb=sec.querySelector('.fb'); const ok=oi===q.correct;
+  fb.textContent = ok ? 'إجابة صح.' : 'إجابة غلط. الصح: '+q.options[q.correct];
+  fb.className='fb '+(ok?'ok':'no'); fb.hidden=false;
+  const why=sec.querySelector('.why'); why.textContent='التفسير: '+q.why; why.hidden=false;
+  const done=Object.keys(answered).length;
+  const okc=Object.keys(answered).filter(k=>answered[k]===qs[k].correct).length;
+  gamesEl.querySelector('.done').textContent=ar(done);
+  gamesEl.querySelector('.okcount').textContent=ar(okc);
+  const sc=document.getElementById('quizScore');
+  if(done===qs.length){ sc.textContent='نتيجتك '+ar(okc)+' من '+ar(qs.length); sc.className='score'+(okc===qs.length?' full':''); sc.hidden=false; }
+}
+</script>
+</body>
+</html>
