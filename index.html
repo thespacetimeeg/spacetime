@@ -175,6 +175,18 @@ footer{margin-top:26px;padding:26px 0 40px;border-top:1px solid var(--line);colo
 .clinks{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .clinks a{font-size:12px;font-weight:800;padding:7px 14px;border-radius:10px;border:1px solid var(--line2);color:#fff;text-decoration:none;background:rgba(255,47,208,.08)}
 .clinks a:hover{background:rgba(255,47,208,.2)}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.fcard{padding:0 0 16px;border-radius:18px;background:var(--card);border:1px solid var(--line);overflow:hidden;text-align:center;transition:transform .4s ease,box-shadow .4s ease}
+.fcard:hover{transform:translateY(-4px);box-shadow:0 22px 54px rgba(192,38,255,.26)}
+.fart{position:relative;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden}
+.fart span{font-family:"Poppins",sans-serif;font-size:34px;font-weight:500;letter-spacing:.12em;color:#fff;text-shadow:0 0 24px rgba(255,47,208,.85);animation:glowPulse 6s ease-in-out infinite}
+.fart::after{content:"";position:absolute;top:-40%;bottom:-40%;width:42%;left:0;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.14),rgba(255,255,255,0));animation:sweep 9s linear infinite}
+.fa1{background:radial-gradient(420px 200px at 70% 0%,rgba(255,47,208,.34),transparent 65%),linear-gradient(150deg,#25093d,#0d0418)}
+.fa2{background:radial-gradient(420px 200px at 70% 0%,rgba(64,224,255,.26),transparent 65%),linear-gradient(150deg,#0a2436,#060b18)}
+.fa3{background:radial-gradient(420px 200px at 70% 0%,rgba(255,210,30,.24),transparent 65%),linear-gradient(150deg,#241d06,#0d0a02)}
+.fcard h4{margin:14px 14px 4px;font-size:15px;color:#fff}
+.fcard p{margin:0 14px 12px;font-size:12.5px;color:var(--muted);font-weight:700}
+.fcard .btn{display:inline-block;padding:9px 20px;font-size:12.5px}
 </style></head><body>
 
 <header><div class="wrap hrow">
@@ -258,6 +270,21 @@ footer{margin-top:26px;padding:26px 0 40px;border-top:1px solid var(--line);colo
         <a class="num" href="tel:+201113425592">01113425592</a>
         <a class="num" href="tel:+201148105164">01148105164</a>
         <div class="clinks"><a href="https://wa.me/201113425592" target="_blank" rel="noreferrer">واتساب Tamany</a><a href="https://wa.me/201148105164" target="_blank" rel="noreferrer">واتساب Reem</a></div></div>
+    </div>
+  </section>
+
+  <section id="fun" style="margin-top:26px">
+    <div class="shead"><h2><em>ترفيهي</em></h2></div>
+    <div class="fgrid">
+      <article class="fcard"><div class="fart fa1"><span>١٠٠</span></div>
+        <h4>كراسة التلوين — الزمكان</h4><p>كراسة ١٠٠ صفحة تلوين من مناهج الدراسات.</p>
+        <a class="btn" href="#">قريبًا</a></article>
+      <article class="fcard"><div class="fart fa2"><span>★</span></div>
+        <h4>الاستيكرات</h4><p>باك ستيكرات من المناهج التلاتة.</p>
+        <a class="btn" href="#">قريبًا</a></article>
+      <article class="fcard"><div class="fart fa3"><span>Aa</span></div>
+        <h4>تلوين الألماني</h4><p>تلوين حروف وتلوين كلمات — Deutsch Academy.</p>
+        <a class="btn" href="#">قريبًا</a></article>
     </div>
   </section>
 
